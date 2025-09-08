@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tambah Peminjaman</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <h1>Tambah Data Peminjaman</h1>
+    <form method="POST">
+        <p>Nama Peminjam: <input type="text" name="nama_peminjam"></p>
+        <p>Nama Buku: <input type="text" name="nama_buku"></p>
+        <p>Tanggal Peminjaman: <input type="text" name="tanggal_peminjaman"></p>
+        <p>Tanggal Pengembalian: <input type="text" name="tanggal_pengembalian"></p>
+        <input type="submit" value="Simpan">
+    </form>
+    <a href="{{ url_for('index') }}">Kembali</a>
+</body>
+</html>

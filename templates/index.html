@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Daftar Peminjaman</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <h1>Daftar Peminjaman</h1>
+    <a href="{{ url_for('add') }}">Tambah Data</a>
+    <table border="1">
+        <tr><th>ID Peminjaman</th><th>Nama Peminjam</th><th>Nama Buku</th><th>Tanggal Peminjaman</th><th>Tanggal Pengembalian</th><th>Aksi</th></tr>
+        {% for row in peminjaman %}
+        <tr>
+            <td>{{ row[0] }}</td>
+            <td>{{ row[1] }}</td>
+            <td>{{ row[2] }}</td>
+            <td>{{ row[3] }}</td>
+            <td>{{ row[4] }}</td>
+            <td><a href="{{ url_for('edit', id=row[0]) }}">Edit</a> | <a href="{{ url_for('hapus', id=row[0]) }}">Hapus</a></td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>

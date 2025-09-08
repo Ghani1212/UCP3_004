@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Peminjaman</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <h1>Edit Data Peminjaman</h1>
+    <form method="POST">
+        <p>Nama Peminjam: <input type="text" name="nama_peminjam" value="{{ peminjaman[1] }}"></p>
+        <p>Nama Buku: <input type="text" name="nama_buku" value="{{ peminjaman[2] }}"></p>
+        <p>Tanggal Peminjaman: <input type="text" name="tanggal_peminjaman" value="{{ peminjaman[3] }}"></p>
+        <p>Tanggal Pengembalian: <input type="text" name="tanggal_pengembalian" value="{{ peminjaman[4] }}"></p>
+        <input type="submit" value="Update">
+    </form>
+    <a href="{{ url_for('index') }}">Kembali</a>
+</body>
+</html>
